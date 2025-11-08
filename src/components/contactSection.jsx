@@ -19,8 +19,7 @@ export const ContactSection=()=>{
         </h2>
 
         <p className={"text-center text-muted-foreground mb-12 max-w-2xl mx-auto"} >
-        00:00:06,131 00:00:08,133
-        ["Hymn for Nuns" playing]00:00:09,800:00:14,180Thou strength is found 00:00:14,264 00:00:18,101 Guided by our lord 00:00:18,184 00:00:23,690 Enduring this dark night500:00:23,773 00:00:25,775-[screaming] -[gun shots]00:00:25,859 00:00:29,029Thine eyes that shine 00:00:29,112  00:00:33,241 Follow not in vain
+        A hardworking and self-motivated developer with a strong focus on efficiency, problem-solving, and continuous improvement. I’ve built some personal projects that reflect my commitment to learning, experimentation, and real-world application of technology. With an analytical mindset and a keen interest in how systems and economies work, I take pride in following structured processes, delivering results, and growing through every challenge. I see learning as a key tool for achievement and strive to contribute my skills to forward-thinking organizations that value innovation and dedication.
         </p>
 
         <div className={"grid grid-cols-1 md:grid-cols-2 gap-12"} >

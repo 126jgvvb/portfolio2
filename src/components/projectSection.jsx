@@ -3,28 +3,28 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react"
 const projects=[
     {
         id:1,
-        title:"Ecommerce website",
-        description:"Ecommerce business website",
-        image:"/projects/project1.jpg",
+        title:"Forgery Detection",
+        description:"A system for detecting forged documents",
+        image:"/projects/project1.png",
         tags:["React","TailwindCSS"],
         demoURL:"#",
         githubURL:"#"
     },
     {
         id:2,
-        title:"WIFI Monitoring website",
+        title:"Twist voucher system",
         description:"A system tracking the wifi usage by clients in various locations",
-        image:"/projects/project2.jpg",
+        image:"/projects/project2.png",
         tags:["React","TailwindCSS"],
         demoURL:"#",
         githubURL:"#"
     },
     {
         id:3,
-        title:"Meals Tracker website",
-        description:"A system tracking the daily meals provided by the vendor to company",
-        image:"/projects/project3.jpg",
-        tags:["React","TailwindCSS"],
+        title:"Estates mobile app",
+        description:"A mobile app for managing estates",
+        image:"/projects/project3.jpeg",
+        tags:["flutter","dart"],
         demoURL:"#",
         githubURL:"#"
     }
@@ -39,8 +39,7 @@ export const ProjectSection=()=>{
             </h2>
 
             <p className={"text-center text-muted-foreground mb-12 max-w-2xl mx-auto"} >
-            00:00:06,131 00:00:08,133
-            ["Hymn for Nuns" playing]00:00:09,800:00:14,180Thou strength is found 00:00:14,264 00:00:18,101 Guided by our lord 00:00:18,184 00:00:23,690 Enduring this dark night500:00:23,773 00:00:25,775-[screaming] -[gun shots]00:00:25,859 00:00:29,029Thine eyes that shine 00:00:29,112  00:00:33,241 Follow not in vain
+            A hardworking and self-motivated developer with a strong focus on efficiency, problem-solving, and continuous improvement. I’ve built some personal projects that reflect my commitment to learning, experimentation, and real-world application of technology. With an analytical mindset and a keen interest in how systems and economies work, I take pride in following structured processes, delivering results, and growing through every challenge. I see learning as a key tool for achievement and strive to contribute my skills to forward-thinking organizations that value innovation and dedication.
             </p>
 
             <div className={"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"} >
@@ -54,8 +53,8 @@ export const ProjectSection=()=>{
                             <div className={"p-6"} >
                                 <div className={"flex flex-wrap gap-2 mb-4"} >
                                 {
-                                    project.tags.map((tag)=>(
-                                        <span className={"px-2 py-1 text-xs font-medium border rounded-full bg-secondary text-secondary"} >{tag}</span>
+                                    project.tags.map((tag,key)=>(
+                                        <span key={key} className={"px-2 py-1 text-xs font-medium border rounded-full bg-secondary text-secondary"} >{tag}</span>
                                     ))
                                 }
                                 </div>
